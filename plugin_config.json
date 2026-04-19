@@ -1,0 +1,15 @@
+{
+  "enabled": false,
+  "auto_run_on_start": true,
+  "models_root": "2D",
+  "watermark_keyword": "水印",
+  "expression_dir_names": "expression,expressions",
+  "append_first_expression_to_tail": true,
+  "keep_watermark_expression": true,
+  "create_backup": true,
+  "backup_dir": "backups",
+  "skip_processed_models": true,
+  "state_file": "processed_models.json",
+  "overwrite_conflict_policy": "rename",
+  "report_path": "last_run.md"
+}

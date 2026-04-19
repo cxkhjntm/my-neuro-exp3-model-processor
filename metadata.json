@@ -1,0 +1,10 @@
+{
+  "name": "exp3-model-processor",
+  "displayName": "EXP3 表情整理器",
+  "version": "0.1.0",
+  "author": "cxkhjntm",
+  "description": "整理 Live2D 模型表情文件，合并水印参数并重建 model3 的 Expressions。",
+  "repo": "https://github.com/你的名字/插件仓库",
+  "lang": "python",
+  "main": "index.py"
+}
