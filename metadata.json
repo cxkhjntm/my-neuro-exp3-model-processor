@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "author": "cxkhjntm",
   "description": "整理 Live2D 模型表情文件，合并水印参数并重建 model3 的 Expressions。",
-  "repo": "https://github.com/你的名字/插件仓库",
+  "repo": "https://github.com/cxkhjntm/my-neuro-exp3-model-processor.git",
   "lang": "python",
   "main": "index.py"
 }
